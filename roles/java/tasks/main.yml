@@ -1,0 +1,14 @@
+---
+- name: Install Java
+  apt:
+    name: "{{ java_package }}"
+    state: present
+
+- name: Check Java version
+  command: java -version
+  register: java_version
+  changed_when: false
+
+- name: Display Java installation status
+  debug:
+    msg: "Java installation completed successfully"

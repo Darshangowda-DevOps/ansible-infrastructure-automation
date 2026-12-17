@@ -1,0 +1,9 @@
+---
+- name: Update Ubuntu package cache
+  apt:
+    update_cache: true
+
+- name: Install five utility packages
+  apt:
+    name: "{{ utility_packages }}"
+    state: present

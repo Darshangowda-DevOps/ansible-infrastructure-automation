@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ website_title }}</title>
+</head>
+
+<body style="background-color:navy;color:white;text-align:center;">
+
+    <h1>Welcome to {{ company_name }}</h1>
+    <h2>{{ website_title }}</h2>
+
+    <h3>Environment: {{ environment }}</h3>
+
+    <hr>
+
+    <h2>Server Information</h2>
+
+    <p>Hostname: {{ ansible_hostname }}</p>
+
+    <p>IP Address: {{ ansible_default_ipv4.address }}</p>
+
+    <p>Operating System: {{ ansible_distribution }}</p>
+
+    <p>OS Version: {{ ansible_distribution_version }}</p>
+
+    <p>Architecture: {{ ansible_architecture }}</p>
+
+    <p>CPU Cores: {{ ansible_processor_vcpus }}</p>
+
+    <p>Total RAM: {{ ansible_memtotal_mb }} MB</p>
+
+    <hr>
+
+    <h3>Deployed using Ansible Jinja2 Template</h3>
+
+</body>
+</html>
+
+

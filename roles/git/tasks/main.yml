@@ -1,0 +1,14 @@
+---
+- name: Install Git
+  apt:
+    name: "{{ git_package }}"
+    state: present
+
+- name: Check Git version
+  command: git --version
+  register: git_version
+  changed_when: false
+
+- name: Display Git version
+  debug:
+    var: git_version.stdout

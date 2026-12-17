@@ -1,0 +1,14 @@
+---
+- name: Create developers group
+  group:
+    name: developers
+    state: present
+
+- name: Create Linux users
+  user:
+    name: "{{ item.username }}"
+    group: "{{ item.group }}"
+    shell: /bin/bash
+    create_home: true
+    state: present
+  loop: "{{ linux_users }}"

@@ -1,0 +1,5 @@
+---
+nginx_port: 80
+website_title: "DevOps Infrastructure"
+company_name: "Hiqode Innovations"
+deployment_environment: "Development"

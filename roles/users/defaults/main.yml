@@ -1,0 +1,7 @@
+---
+linux_users:
+  - username: developer1
+    group: developers
+
+  - username: developer2
+    group: developers

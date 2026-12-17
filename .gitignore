@@ -1,0 +1,31 @@
+# Private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+.ssh/
+
+# Real inventory
+inventory/hosts
+
+# Credentials
+.env
+.env.*
+*.secret
+secrets/
+vault-password-file
+
+# Ansible generated files
+*.retry
+*.log
+
+# Python generated files
+__pycache__/
+*.pyc
+
+
+#Why do we need .gitignore?
+
+#Your inventory file contains real worker IP addresses and your SSH key path. Your PEM file contains your private SSH key.
+
+#We don't want these uploaded to GitHub.

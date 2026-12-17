@@ -1,0 +1,7 @@
+---
+utility_packages:
+  - curl
+  - wget
+  - unzip
+  - tree
+  - htop

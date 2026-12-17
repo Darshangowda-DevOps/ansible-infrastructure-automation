@@ -1,0 +1,6 @@
+[webserver]
+YOUR_WORKER_PUBLIC_IP_1
+YOUR_WORKER_PUBLIC_IP_2
+
+[webserver:vars]
+ansible_user=ubuntu
